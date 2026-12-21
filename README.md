@@ -68,3 +68,11 @@ The scripts use the upstream [mount](https://github.com/HiveForensics-AI/knolo-c
 ## Authorship and license
 
 Original teaching materials and code produced and tested with OpenAI Codex for the individual entrant usermax83. The example uses fictional data. The original work is released under the [Apache License 2.0](LICENSE). The separately installed dependencies retain their own licenses.
+
+## Converting an XML article to HTML?
+
+For a second free example, [follow a missing departure time](https://github.com/usermax83/xml-footnote-check). It shows how an XSLT rule can keep the ship’s name and drop the words that follow it.
+
+For your own article, a separate **US$30 pilot** covers one English text of up to 2,000 words in one agreed XML vocabulary. You get the HTML, a short report and one revision.
+
+[Ask about an XML conversion](https://docs.google.com/forms/d/e/1FAIpQLSdBUMhstVC1gKmJUP10W-483tx7zSbwtMHOUyTbP5qHOlCodg/viewform) with your public homepage and reply email. Mention “XML via Note Return” and the tag set if you know it. Keep manuscripts, private links and credentials out of the form. Asking is free. We use Codex to review inquiries and convert articles, and confirm the scope by email before you decide.
