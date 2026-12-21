@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<handout title="Reading the Tide Gauge">
+  <p id="p1">At dawn, read the <em>lower mark</em> <em>at 4</em> on the gauge<ref id="c1" note="n1">1</ref>.</p>
+  <p id="p2">Record the height<ref id="c2" note="n2">2</ref> before the bell.</p>
+  <p id="p3">At dusk, check the mark again<ref id="c3" note="n1">1</ref>.</p>
+  <notes>
+    <note id="n1">The lower mark sits beside the iron rung.</note>
+    <note id="n2">Use the scale painted on the east post.</note>
+  </notes>
+</handout>
